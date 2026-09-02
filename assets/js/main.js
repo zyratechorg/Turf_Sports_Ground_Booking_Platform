@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initFormValidation();
   initTurfFilters();
   initCountdownTimer();
+  initFAQAccordion();
 });
 
 /* ==========================================
@@ -326,4 +327,26 @@ function initCountdownTimer() {
 
   update();
   setInterval(update, 1000);
+}
+
+/* ==========================================
+   8. FAQ ACCORDION TOGGLE ENGINE
+   ========================================== */
+function initFAQAccordion() {
+  const faqButtons = document.querySelectorAll('.faq-question');
+
+  faqButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const faqItem = btn.closest('.faq-item');
+      const isActive = faqItem.classList.contains('active');
+
+      document.querySelectorAll('.faq-item').forEach(item => {
+        item.classList.remove('active');
+      });
+
+      if (!isActive) {
+        faqItem.classList.add('active');
+      }
+    });
+  });
 }

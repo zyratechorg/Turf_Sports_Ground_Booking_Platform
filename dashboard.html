@@ -173,9 +173,9 @@
 
         <div class="slot-picker-container">
           <div class="slot-picker-header">
-            <div>
+            <div style="max-width: 100%;">
               <h3 style="font-weight: 540;">Select Arena Ground</h3>
-              <select class="form-input" style="margin-top: 0.5rem; width: 280px;">
+              <select class="form-input" style="margin-top: 0.5rem; width: 100%; max-width: 280px; box-sizing: border-box;">
                 <option>Strikers Arena 7v7 (₹1,400/hr)</option>
                 <option>PowerPlay Box Cricket (₹1,100/hr)</option>
                 <option>Ace Indoor Badminton (₹800/hr)</option>
@@ -196,8 +196,8 @@
             <button class="slot-btn">09:00 PM</button>
           </div>
 
-          <div style="margin-top: 1.5rem; text-align: right;">
-            <button class="btn btn-primary" onclick="alert('Slot successfully booked! E-ticket generated in history.')">Confirm Booking (₹1,400)</button>
+          <div style="margin-top: 1.5rem; display: flex; justify-content: flex-end;">
+            <button class="btn btn-primary" style="max-width: 100%;" onclick="alert('Slot successfully booked! E-ticket generated in history.')">Confirm Booking (₹1,400)</button>
           </div>
         </div>
       </section>
